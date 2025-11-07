@@ -1,0 +1,39 @@
+name: bill_splitter_app
+description: Um aplicativo para dividir contas com amigos usando Firebase.
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Pacotes do Firebase (Core, Auth, Firestore)
+  firebase_core: ^3.1.0
+  firebase_auth: ^5.1.0
+  cloud_firestore: ^5.0.1
+  
+  # Pacote para gráficos
+  fl_chart: ^0.68.0
+  
+  # Pacote para formatação de datas
+  intl: ^0.19.0
+  
+  # Para salvar localmente a preferência de tema
+  shared_preferences: ^2.2.3
+
+  # NOVO PACOTE: Para gerenciamento de estado (ex: ThemeService)
+  provider: ^6.1.2
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
